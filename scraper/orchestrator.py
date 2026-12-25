@@ -116,7 +116,7 @@ def run():
 
         parsers = [
             PropertyProParser(active_listings),
-            PrivatePropertyParser(active_listings),
+            # PrivatePropertyParser(active_listings),
             NigeriaPropertyCentreParser(active_listings),
             # JijiParser(active_listings),
         ]
